@@ -37,3 +37,5 @@
 - prompts/aios_core.md
 - scripts/aios_bootstrap.sh
 - servers/planetary-agents-mcp.ts
+## Parental Context
+- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
